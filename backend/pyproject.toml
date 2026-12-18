@@ -1,0 +1,28 @@
+[project]
+name = "market-atlas"
+version = "0.1.0"
+description = "Backend API for MarketAtlas second-hand product discovery platform."
+readme = "README.md"
+authors = [
+    { name = "Foster Rae", email = "142706472+FosterSenpai@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.3",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+market-atlas = "market_atlas:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
+]
